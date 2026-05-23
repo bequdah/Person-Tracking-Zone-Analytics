@@ -39,6 +39,8 @@ streamlit run app.py
 ```
 This will open a browser window. Simply drag and drop your video file (or use the provided `sample_people.mp4`), and the system will automatically process the video and display the analytics in real-time.
 
+![نتيجة التتبع (GIF)](output.gif)
+
 ## How it Works 🧠
 1. **Detection**: Every frame is passed through the YOLOv8 network to locate bounding boxes for all persons.
 2. **Tracking**: The tracking algorithm associates current detections with previous trajectories based on bounding box overlaps (ByteTrack).
