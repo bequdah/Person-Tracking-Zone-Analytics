@@ -1,0 +1,114 @@
+[
+    {
+        "timestamp": "2026-05-23T10:25:25.816155",
+        "video_time_sec": 1.83,
+        "video_time_str": "00:01.833",
+        "frame_number": 22,
+        "event": "entry",
+        "person_id": 1
+    },
+    {
+        "timestamp": "2026-05-23T10:25:45.610255",
+        "video_time_sec": 6.33,
+        "video_time_str": "00:06.333",
+        "frame_number": 76,
+        "event": "exit",
+        "person_id": 1
+    },
+    {
+        "timestamp": "2026-05-23T10:26:09.805198",
+        "video_time_sec": 15.17,
+        "video_time_str": "00:15.166",
+        "frame_number": 182,
+        "event": "entry",
+        "person_id": 2
+    },
+    {
+        "timestamp": "2026-05-23T10:26:09.974045",
+        "video_time_sec": 15.25,
+        "video_time_str": "00:15.250",
+        "frame_number": 183,
+        "event": "entry",
+        "person_id": 3
+    },
+    {
+        "timestamp": "2026-05-23T10:26:20.105585",
+        "video_time_sec": 20.17,
+        "video_time_str": "00:20.166",
+        "frame_number": 242,
+        "event": "exit",
+        "person_id": 3
+    },
+    {
+        "timestamp": "2026-05-23T10:26:21.155853",
+        "video_time_sec": 20.83,
+        "video_time_str": "00:20.833",
+        "frame_number": 250,
+        "event": "exit",
+        "person_id": 2
+    },
+    {
+        "timestamp": "2026-05-23T10:26:38.579241",
+        "video_time_sec": 28.5,
+        "video_time_str": "00:28.500",
+        "frame_number": 342,
+        "event": "entry",
+        "person_id": 4
+    },
+    {
+        "timestamp": "2026-05-23T10:26:39.347290",
+        "video_time_sec": 28.92,
+        "video_time_str": "00:28.916",
+        "frame_number": 347,
+        "event": "entry",
+        "person_id": 5
+    },
+    {
+        "timestamp": "2026-05-23T10:26:40.087982",
+        "video_time_sec": 29.42,
+        "video_time_str": "00:29.416",
+        "frame_number": 353,
+        "event": "entry",
+        "person_id": 6
+    },
+    {
+        "timestamp": "2026-05-23T10:26:48.471208",
+        "video_time_sec": 33.33,
+        "video_time_str": "00:33.333",
+        "frame_number": 400,
+        "event": "exit",
+        "person_id": 4
+    },
+    {
+        "timestamp": "2026-05-23T10:26:48.587969",
+        "video_time_sec": 33.42,
+        "video_time_str": "00:33.416",
+        "frame_number": 401,
+        "event": "exit",
+        "person_id": 6
+    },
+    {
+        "timestamp": "2026-05-23T10:26:49.220200",
+        "video_time_sec": 33.83,
+        "video_time_str": "00:33.833",
+        "frame_number": 406,
+        "event": "exit",
+        "person_id": 5
+    },
+    {
+        "timestamp": "2026-05-23T10:27:02.588034",
+        "video_time_sec": 43.67,
+        "video_time_str": "00:43.666",
+        "frame_number": 524,
+        "event": "entry",
+        "person_id": 7
+    },
+    {
+        "timestamp": "2026-05-23T10:27:09.789348",
+        "video_time_sec": 46.58,
+        "video_time_str": "00:46.583",
+        "frame_number": 559,
+        "event": "exit",
+        "person_id": 7
+    }
+]
